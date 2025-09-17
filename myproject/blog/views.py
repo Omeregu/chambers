@@ -27,3 +27,12 @@ def blog_details(request, slug):
     comment_count = comment.count()
     Blogpost.objects.filter(pk=blog.pk).update(views=F('views') + 1)
     return render(request, "blog_details.html", {"blog":blog, "blogs": blogs, "comment": comment, "comment_count":comment_count, "categories": categories})
+
+def regional_chamber_news(request):
+    return render(request, "regional_chamber_news.html")
+
+def national_chamber_news(request):
+    return render(request, "national_chamber_news.html")
+
+def international_chamber_news(request):
+    return render(request, "international_chamber_news.html")

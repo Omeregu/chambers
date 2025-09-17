@@ -92,12 +92,11 @@
                                 <a href="detail-page.html" class="nav-item nav-link">Detail  Page</a>
                                 <a href="404.html" class="nav-item nav-link">404 Page</a>
                                 <div class="nav-item dropdown">
-                                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Dropdown</a>
+                                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Chamber News</a>
                                     <div class="dropdown-menu m-0 bg-secondary rounded-0">
-                                        <a href="#" class="dropdown-item">Dropdown 1</a>
-                                        <a href="#" class="dropdown-item">Dropdown 2</a>
-                                        <a href="#" class="dropdown-item">Dropdown 3</a>
-                                        <a href="#" class="dropdown-item">Dropdown 4</a>
+                                        <a href="{% url 'blog:regional_chamber_news' %}" class="dropdown-item">Regional Chamber News</a>
+                                        <a href="{% url 'blog:national_chamber_news' %}" class="dropdown-item">National Chamber News</a>
+                                        <a href="{% url 'blog:international_chamber_news' %}" class="dropdown-item">International Chamber News</a>
                                     </div>
                                 </div>
                                 <a href="contact.html" class="nav-item nav-link">Contact Us</a>
